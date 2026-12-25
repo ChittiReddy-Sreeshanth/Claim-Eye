@@ -1,0 +1,9 @@
+data1a/
+data2/
+data3a/
+data/
+models/*.pkl
+__pycache__/
+models/*pt
+
+temp*.jpg
